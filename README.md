@@ -1,18 +1,21 @@
 
+<!-- HEADER BANNER -->
+
 <p align="center">
-  <img src="./github-banner.png" width="100%" alt="Aniket - JavaScript Developer Banner" />
+  <img src="./github-banner.png" width="100%" alt="Aniket Developer Banner" />
 </p>
 
+<h1 align="center">👋 Hey, I'm Aniket</h1>
 
-# 👋 Hey, I'm Aniket
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=JavaScript+Developer;Frontend+%26+Backend+Developer;Building+Web+Applications;Always+Learning+Something+New" alt="Typing SVG" />
+</p>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&width=600&lines=JavaScript+Developer;Frontend+%26+Backend+Developer;Building+Web+Applications;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=3B82F6\&width=600\&lines=JavaScript+Developer;Frontend+%26+Backend+Developer;Building+Web+Applications;Always+Learning+Something+New)" alt="Typing SVG" />
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Developer-121B2E?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Developer-121B2E?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)" />
-&#x20; \<img src="[https://img.shields.io/badge/Web%20Development-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Web%20Development-1D4ED8?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Developer-121B2E?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/Web%20Development-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</p>
 
 ---
 
@@ -33,29 +36,29 @@ I'm Aniket, a developer passionate about building interactive websites and funct
 
 ## 🛠️ Tech Stack
 
-### Languages
+### 💻 Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,html,css](https://skillicons.dev/icons?i=js,html,css)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=js,html,css" alt="Languages" />
+</p>
 
-### Frontend Development
+### 🎨 Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap](https://skillicons.dev/icons?i=html,css,js,bootstrap)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="Frontend technologies" />
+</p>
 
-### Backend Development
+### ⚙️ Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend technologies" />
+</p>
 
-### Database & Tools
+### 🗄️ Database & Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,postman](https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,postman)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,postman" alt="Database and development tools" />
+</p>
 
 ---
 
@@ -95,28 +98,24 @@ An early web development project.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=aniket44788&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=aniket44788\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aniket44788&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=aniket44788\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aniket44788&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniket44788&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
-\<p align="center">   \<img width="90%" src="[https://streak-stats.demolab.com?user=aniket44788&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=aniket44788\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=aniket44788&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/aniket44788/aniket44788/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
+  <img src="https://raw.githubusercontent.com/aniket44788/aniket44788/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 </p>
 
 ---
-
 
 ## 🎯 Currently Working On
 
@@ -130,18 +129,18 @@ An early web development project.
 
 ## 🤝 Connect With Me
 
-\<p>
-&#x20; \<a href="[https://github.com/aniket44788](https://github.com/aniket44788)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/aniket44788">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>✨ Turning ideas into code, and code into experiences.\</b>
-\</p>
+<p align="center">
+  <b>✨ Turning ideas into code, and code into experiences.</b>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,100:2563EB\&height=100\&section=footer)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer" width="100%" alt="Footer banner" />
+</p>
