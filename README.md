@@ -1,3 +1,9 @@
+
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Aniket - JavaScript Developer Banner" />
+</p>
+
+
 # 👋 Hey, I'm Aniket
 
 \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&width=600&lines=JavaScript+Developer;Frontend+%26+Backend+Developer;Building+Web+Applications;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=3B82F6\&width=600\&lines=JavaScript+Developer;Frontend+%26+Backend+Developer;Building+Web+Applications;Always+Learning+Something+New)" alt="Typing SVG" />
