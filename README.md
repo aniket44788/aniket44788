@@ -95,6 +95,23 @@ An early web development project.
 
 ---
 
+
+
+---
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/aniket44788/aniket44788/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
+
+---
+
+
 ## 🎯 Currently Working On
 
 - Improving JavaScript skills
