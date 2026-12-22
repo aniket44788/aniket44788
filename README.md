@@ -160,45 +160,58 @@ I'm Aniket, a Full Stack Developer passionate about building modern web applicat
 
 ---
 
+
 ## 💼 Featured Projects
 
-### 01. Cloud Campus – SaaS ERP
+### 01. Khajrana Ganesh Prashad – E-commerce Website & Mobile App
 
-Multi-tenant SaaS ERP platform with school management, branch administration, student management and subscription modules.
+An online platform to sell and deliver Prashad from Khajrana Ganesh Temple. Customers can explore Prashad products and place orders through the website and mobile application.
 
-**Technologies:** NestJS, Node.js, PostgreSQL, Prisma, AWS.
+- 🌐 Website Impressions: 10K+
+- 👥 Website Visitors: 300+
+- 🛒 Online Prashad Selling Platform
+- 📱 Website & Mobile Application
 
-### 02. Love Fitness – Fitness Mobile App
-
-Cross-platform fitness application with exercise guides, diet plans, workout information and supplement enquiry functionality.
-
-**Technologies:** React Native, Expo, Node.js, Express.js, MongoDB.
-
-### 03. ShareX – P2P File Sharing
-
-Peer-to-peer file-sharing application using real-time communication and WebRTC technology.
-
-**Technologies:** React, Node.js, Express.js, Socket.IO, WebRTC.
-
-### 04. JetStream Chat
-
-Real-time messaging system using event-driven architecture.
-
-**Technologies:** Node.js, NATS, JetStream, Socket.IO.
-
-### 05. OTT Media Streaming
-
-Video processing and streaming implementation with cloud storage and CDN delivery.
-
-**Technologies:** Node.js, AWS S3, AWS MediaConvert, CloudFront, HLS.
-
-### 06. JavaScript & Backend Projects
-
-A collection of web development, CRUD applications, REST APIs and backend implementations.
-
-[View GitHub Repositories](https://github.com/aniket44788?tab=repositories)
+**Technologies:** React.js (JSX), React Native, Node.js, Express.js, MongoDB.
 
 ---
+
+### 02. ShareX – Private P2P File Sharing (Open Source)
+
+A cross-platform peer-to-peer file-sharing application that enables users to transfer files privately between web browsers and mobile applications.
+
+The goal is to make file sharing seamless between different platforms without depending on traditional centralized file storage.
+
+- 🔄 Browser-to-Browser File Sharing
+- 📱 Mobile App-to-Browser File Sharing
+- 🔐 Private Peer-to-Peer Transfers
+- 🌍 Cross-Platform File Sharing
+- 💻 Open Source Project
+
+**Technologies:** React.js, React Native, WebRTC, Node.js, Express.js, Socket.IO.
+
+---
+
+### 03. Love Fitness – Gym & Fitness Mobile App
+
+A fitness mobile application developed for a gym to help users explore workout routines, exercise guides, diet plans and supplement products with enquiry functionality.
+
+- 🏋️ Exercise & Workout Guides
+- 🥗 Diet & Nutrition Plans
+- 💊 Supplement Shop with Enquiry
+- 📱 Cross-Platform Mobile Application
+- 🎨 Modern & Responsive UI
+
+**Technologies:** React Native, Expo, Expo Router, NativeWind, Node.js, Express.js, MongoDB.
+
+---
+
+<p align="center">
+  <b>🚀 Building real-world products that solve practical problems.</b>
+</p>
+
+---
+
 
 ## 📊 GitHub Statistics
 
